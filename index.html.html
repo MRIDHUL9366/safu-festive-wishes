@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Merry Christmas from Swafooh</title>
+<meta name="claude:search" content="An animated Christmas and New Year greeting card from Swafooh. Tap the gift box to open a snowy night scene with a twinkling tree and wishes, and tap the button for fireworks.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&family=Mountains+of+Christmas:wght@700&family=Chewy&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{min-height:100%;background:#14235c;color:#fff;font-family:'Baloo 2',sans-serif;text-align:center;overflow-x:hidden}
+main{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px}
+h1{font-family:'Mountains of Christmas',cursive;font-size:clamp(2.4rem,10vw,4.5rem);color:#ffd447;line-height:1.1}
+button{font:700 1.15rem 'Baloo 2',sans-serif;cursor:pointer}
+button:focus-visible{outline:4px solid #fff;outline-offset:4px}
+#gift{background:none;border:0;color:#fff}
+.box{display:block;position:relative;width:170px;height:130px;margin:60px auto 30px;background:#e63946;border-radius:8px;animation:wiggle 1.6s infinite}
+.box::before{content:"";position:absolute;left:-10px;top:-24px;width:190px;height:36px;background:#ff5a67;border-radius:6px}
+.box::after{content:"🎀";position:absolute;left:0;right:0;top:-66px;font-size:4rem}
+.box i{position:absolute;left:70px;top:-24px;width:30px;height:154px;background:#ffd447}
+#card{display:none;max-width:560px}
+#card>*{animation:pop .7s both}
+#card>:nth-child(2){animation-delay:.3s}
+#card>:nth-child(3){animation-delay:.6s}
+#card>:nth-child(4){animation-delay:.9s}
+#card>:nth-child(5){animation-delay:1.2s}
+.tree{position:relative;width:200px;margin:0 auto 10px}
+.tree div{height:62px;margin:-14px auto 0;background:#2fbf71;clip-path:polygon(50% 0,100% 100%,0 100%)}
+.tree div:nth-of-type(1){width:110px;margin-top:0}
+.tree div:nth-of-type(2){width:155px}
+.tree div:nth-of-type(3){width:200px}
+.tree span{position:absolute;width:12px;height:12px;border-radius:50%;background:#ffd447;box-shadow:0 0 12px 4px currentColor;animation:blink 1s infinite alternate}
+.tree b{position:absolute;top:-26px;left:0;right:0;font-size:2.4rem;color:#ffd447}
+.trunk{width:34px;height:26px;margin:auto;background:#8b5a2b}
+p{font-size:clamp(1.05rem,4.2vw,1.3rem);margin:12px 0}
+.quote{background:#fff;color:#14235c;border:4px dashed #e63946;border-radius:20px;padding:14px 18px}
+.from{font:700 2rem 'Mountains of Christmas',cursive;color:#7df0b0}
+#boom{background:#ffd447;color:#14235c;border:0;border-radius:40px;padding:12px 26px;box-shadow:0 5px 0 #b58900}
+.fx{position:fixed;top:-30px;pointer-events:none;animation:fall linear forwards}
+.spark{position:fixed;width:9px;height:9px;border-radius:50%;pointer-events:none;animation:burst 1.2s ease-out forwards}
+@keyframes wiggle{0%,60%,100%{transform:rotate(0)}70%{transform:rotate(-6deg)}80%{transform:rotate(6deg)}90%{transform:rotate(-3deg)}}
+@keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+@keyframes blink{to{opacity:.25}}
+@keyframes fall{to{transform:translate(40px,110vh) rotate(360deg)}}
+@keyframes burst{to{transform:translate(var(--x),var(--y));opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.fx,.spark{display:none}}
+body{background:linear-gradient(160deg,#2b0a5e,#7b1fa2 45%,#e0457b 80%,#ff9f68) fixed}
+main{position:relative;z-index:1}
+h1{color:#fff;text-shadow:0 3px 0 #e0115f,0 0 24px #ffe66d}
+#card{background:rgba(35,6,80,.55);border:3px solid #ffe66d;border-radius:32px;padding:44px 18px 24px;box-shadow:0 0 40px #ff6ec7}
+.box{background:#00c2a8;box-shadow:0 0 45px #ffe66d}
+.box::before{background:#19e3c5}
+.box i{background:#ff3d81}
+.quote{background:#fff7d6;color:#4a126b;border-color:#ff3d81}
+.from{color:#ffe66d}
+#boom{background:linear-gradient(90deg,#ffe66d,#ff9f1c);box-shadow:0 5px 0 #c2410c}
+.santa{position:fixed;top:4vh;left:0;font-size:2.6rem;animation:fly 11s linear infinite;pointer-events:none}
+@keyframes fly{from{transform:translateX(110vw)}to{transform:translateX(-160px)}}
+@media(prefers-reduced-motion:reduce){.santa{display:none}}
+#song{background:#19e3c5;color:#2b0a5e;border:0;border-radius:40px;padding:12px 26px;margin:6px 0 18px;box-shadow:0 5px 0 #0f766e}
+body{background:linear-gradient(180deg,#1d4ed8,#38bdf8 55%,#a7f3d0) fixed}
+h1,.from,.quote,button{font-family:'Chewy','Baloo 2',cursive}
+#card{background:#fffbeb;color:#3b0764;border:8px dotted #ff4d8d;box-shadow:0 12px 0 #7c3aed}
+#card h1{font-family:'Chewy',cursive;text-shadow:none}
+#card h1 em{display:inline-block;font-style:normal;text-shadow:0 3px 0 #3b076433;animation:hop 1.4s infinite}
+.quote{background:#fde047;color:#4c1d95;border:4px solid #7c3aed;font-size:clamp(1.3rem,5.5vw,1.7rem);line-height:1.5;transform:rotate(-1deg)}
+.from{color:#e11d74;font-size:2.4rem}
+@keyframes hop{0%,60%,100%{translate:0 0}30%{translate:0 -10px}}
+.fx,.spark{z-index:5}
+.fx{color:#7cc4ff;text-shadow:0 0 3px #fff}
+.spark{width:11px;height:11px;box-shadow:0 0 8px 2px #fbbf24}
+#card{position:relative}
+.pals{font-size:2.8rem;display:flex;justify-content:center;gap:18px}
+.pals span{display:inline-block;animation:hop 1.2s infinite}
+.pals span:nth-child(even){animation-delay:.4s}
+html,body{height:auto;min-height:100%}
+main{min-height:100vh;min-height:100svh;padding:16px 12px}
+#card{width:100%}
+body{background:radial-gradient(circle,#ffffffb3 2px,transparent 3px) 0 0/70px 70px,radial-gradient(circle,#fde04799 2px,transparent 3px) 35px 35px/90px 90px,linear-gradient(180deg,#1d4ed8,#38bdf8 55%,#a7f3d0)}
+@media(max-width:480px){
+#card{padding:28px 12px 18px;border-width:6px;border-radius:24px}
+#card h1{font-size:clamp(2rem,10vw,2.8rem)}
+.quote{padding:12px 10px;font-size:1.25rem}
+.from{font-size:2rem}
+.pals{gap:12px;font-size:2.3rem}
+#song,#boom{width:100%;max-width:300px}
+}
+</style>
+</head>
+<body>
+<div class="santa" aria-hidden="true">🛷🦌🦌</div>
+<main>
+  <button id="gift">
+    <h1>A surprise for you!</h1>
+    <span class="box"><i></i></span>
+    Tap the gift to open
+  </button>
+  <section id="card">
+    <div class="tree" aria-hidden="true">
+      <b>★</b><div></div><div></div><div></div><div class="trunk" style="height:26px;width:34px;clip-path:none;background:#8b5a2b;margin-top:0"></div>
+      <span style="left:92px;top:35px;color:#ff5a67"></span><span style="left:65px;top:85px;color:#6ecbff"></span><span style="left:118px;top:95px;color:#ff7ad9"></span><span style="left:40px;top:135px;color:#ff5a67"></span><span style="left:95px;top:125px;color:#fff"></span><span style="left:148px;top:138px;color:#6ecbff"></span>
+    </div>
+    <h1>Merry Christmas &amp; Happy New Year 2027!</h1>
+    <p class="quote">“Christmas is for sharing,<br>New Year is for dreaming.<br>I wish you lots of happiness<br>today and every day!”</p>
+    <p>May your days be full of joy, yummy cake, fun games and big dreams. 🎄🎁✨<br><span class="from">With love,<br>Muhammed Swafooh</span></p>
+    <div><button id="song">🔔 Play Jingle Bells</button></div>
+    <div class="pals" aria-hidden="true"><span>🎅</span><span>⛄</span><span>🦌</span><span>🎁</span></div>
+    <button id="boom">🎆 Fireworks!</button>
+  </section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const h=document.querySelector('#card h1'),words=h.textContent.split(' ');
+let k=0;
+h.setAttribute('aria-label',h.textContent);
+h.innerHTML=words.map(w=>'<span aria-hidden="true" style="white-space:nowrap">'+[...w].map(c=>`<em style="color:${['#e11d48','#ea580c','#16a34a','#2563eb','#9333ea'][k%5]};animation-delay:${k++*.07}s">${c}</em>`).join('')+'</span>').join(' ');
+function add(cls,css,text,life){
+  const e=document.createElement('div');
+  e.className=cls;e.style.cssText=css;e.textContent=text||'';
+  document.body.appendChild(e);setTimeout(()=>e.remove(),life);
+}
+setInterval(()=>add('fx',`left:${Math.random()*95}vw;font-size:${10+Math.random()*18}px;animation-duration:${5+Math.random()*5}s`,'❄',10000),250);
+function fireworks(){
+  const colors=['#ffd447','#ff5a67','#6ecbff','#7df0b0','#ff7ad9'];
+  for(let f=0;f<4;f++)setTimeout(()=>{
+    const x=15+Math.random()*70,y=10+Math.random()*45,c=colors[Math.floor(Math.random()*5)];
+    for(let i=0;i<28;i++){
+      const a=i/28*6.283,r=60+Math.random()*70;
+      add('spark',`left:${x}vw;top:${y}vh;background:${c};--x:${Math.cos(a)*r}px;--y:${Math.sin(a)*r}px`,'',1200);
+    }
+  },f*350);
+}
+$('gift').onclick=()=>{$('gift').style.display='none';$('card').style.display='block';scrollTo(0,0);fireworks();setInterval(fireworks,4000);$('song').click()};
+$('boom').onclick=fireworks;
+let ac;
+$('song').onclick=()=>{
+  if(ac){ac.close();ac=null;$('song').textContent='🔔 Play Jingle Bells';return}
+  ac=new (window.AudioContext||window.webkitAudioContext)();
+  const me=ac,n={C:262,D:294,E:330,F:349,G:392};
+  let t=me.currentTime+.1,last;
+  'E1 E1 E2 E1 E1 E2 E1 G1 C1.5 D.5 E4 F1 F1 F1.5 F.5 F1 E1 E1 E.5 E.5 E1 D1 D1 E1 D2 G2'.split(' ').forEach(x=>{
+    const o=me.createOscillator(),g=me.createGain(),d=+x.slice(1)*.28;
+    o.type='triangle';o.frequency.value=n[x[0]]*2;
+    g.gain.setValueAtTime(.25,t);g.gain.exponentialRampToValueAtTime(.001,t+d);
+    o.connect(g).connect(me.destination);o.start(t);o.stop(t+d);t+=d;last=o;
+  });
+  $('song').textContent='⏹ Stop music';
+  last.onended=()=>{if(ac===me){me.close();ac=null;$('song').textContent='🔔 Play Jingle Bells'}};
+};
+</script>
+</body>
+</html>
